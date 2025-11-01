@@ -82,7 +82,7 @@ const OfflineChallan = () => {
   return (
     <div className="max-w-5xl mx-auto bg-white p-6 rounded-xl shadow-lg mt-6">
       <h1 className="text-2xl font-bold text-center mb-6">
-        CTS Application Form (Offline) Download
+        CTS Application Form (Offline)
       </h1>
 
       <form onSubmit={handleSubmit} className="space-y-6">
